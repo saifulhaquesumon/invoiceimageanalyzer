@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app:/app/app  # Mount local 'app' dir into container for live-reloading
+    container_name: invoice_analyzer_api
